@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Large binaries and data
+*.pbix
+*.zip
+*.csv
+*.parquet
+*.bin
+*.exe
+*.dll
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
